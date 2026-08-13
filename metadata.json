@@ -1,0 +1,6 @@
+{
+  "name": "AI-BaaS Platform",
+  "description": "Plataforma PaaS Multi-Tenant para la Producción, Entrega y Operación de Bots Conversacionales",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
